@@ -15,6 +15,8 @@ namespace Oniga_Cristi_Ana_Rut_lab2.Data
         }
 
         public DbSet<Oniga_Cristi_Ana_Rut_lab2.Models.Book> Book { get; set; } = default!;
+        public DbSet<Oniga_Cristi_Ana_Rut_lab2.Models.Author> Author { get; set; } = default!;
         public DbSet<Oniga_Cristi_Ana_Rut_lab2.Models.Publisher> Publisher { get; set; } = default!;
+        public DbSet<Oniga_Cristi_Ana_Rut_lab2.Models.Category> Category { get; set; } = default!;
     }
 }
