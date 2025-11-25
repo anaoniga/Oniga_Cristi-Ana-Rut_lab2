@@ -7,6 +7,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Oniga_Cristi_Ana_Rut_lab2.Data;
 using Oniga_Cristi_Ana_Rut_lab2.Models;
+using Oniga_Cristi_Ana_Rut_lab2.Models.ViewModels;
 
 namespace Oniga_Cristi_Ana_Rut_lab2.Pages.Categories
 {
